@@ -5,4 +5,4 @@ Enhance your ipcam with an Yolo based object detector
 You can set a time range for email alerts.
 
 
-https://i.ibb.co/RDm3Vtx/Selection-285.png
+![](https://i.ibb.co/RDm3Vtx/Selection-285.png)
